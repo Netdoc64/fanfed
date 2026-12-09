@@ -1,0 +1,22 @@
+{
+  "format": "codemap-kosten",
+  "version": 1,
+  "repo": "Netdoc64/fanfed",
+  "waehrung": "USD",
+  "basis": "Listenpreise",
+  "summe": 4.86,
+  "prs": 9,
+  "jePr": {
+    "10": 0.61,
+    "11": 0.3,
+    "12": 0.45,
+    "13": 0.29,
+    "14": 0.4,
+    "15": 0.59,
+    "16": 0.48,
+    "17": 0.54,
+    "18": 0.3
+  },
+  "ohnePr": 0.9,
+  "stand": "2026-12-09T11:59:44.268Z"
+}
