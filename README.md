@@ -1,5 +1,7 @@
 # fanfed
 
+<!-- codemap:kosten -->[![KI-Kosten](https://github.com/Netdoc64/fanfed/raw/zaehler/kosten.svg)](https://github.com/Netdoc64/fanfed/blob/zaehler/kosten.json)
+
 [![CI](https://github.com/Netdoc64/fanfed/actions/workflows/ci.yml/badge.svg)](https://github.com/Netdoc64/fanfed/actions/workflows/ci.yml)
 
 Föderierte Creator-Abo-Plattform: Creator betreiben ihre eigene Instanz,
